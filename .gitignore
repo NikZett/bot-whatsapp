@@ -1,0 +1,10 @@
+# Dependencias pesadas de Node
+node_modules/
+
+# Archivos de sesión de WhatsApp (¡Vital ocultar esto por seguridad!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Otros archivos basura
+npm-debug.log*
+.env
